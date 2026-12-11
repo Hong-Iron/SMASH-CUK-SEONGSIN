@@ -1,0 +1,34 @@
+{
+ "region": "서울 종로구 동숭동",
+ "nameEn": "The Catholic University of Korea Seongsin Campus",
+ "added": "2026-12-11",
+ "rank": 209,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "HANSUNG",
+   "campus": "한성대학교",
+   "km": 0.6
+  },
+  {
+   "code": "SNU-YEONGEON",
+   "campus": "서울대학교 연건캠퍼스",
+   "km": 0.8
+  },
+  {
+   "code": "SKKU",
+   "campus": "성균관대학교 인문사회과학캠퍼스",
+   "km": 1.1
+  },
+  {
+   "code": "SUNGSHIN",
+   "campus": "성신여자대학교 돈암수정캠퍼스",
+   "km": 1.7
+  },
+  {
+   "code": "KU",
+   "campus": "고려대학교 서울캠퍼스",
+   "km": 2.2
+  }
+ ]
+}
